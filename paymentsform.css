@@ -1,0 +1,116 @@
+/* Page background and centering */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e5e5e5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* App container (like a phone screen) */
+.app-container {
+  background-color: #fff;
+  width: 320px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  background-color: #38a000;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-weight: bold;
+  font-size: 20px;
+  position: relative;
+}
+
+.menu-btn {
+  position: absolute;
+  left: 15px;
+  top: 12px;
+  background-color: white;
+  color: #38a000;
+  border: none;
+  border-radius: 50px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Main content */
+.container {
+  padding: 20px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.payment-method {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.payment-method img {
+  width: 40px;
+  height: 40px;
+  margin-right: 15px;
+}
+
+.payment-details p {
+  margin: 3px 0;
+}
+
+/* Transaction History */
+.transaction {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.transaction-header {
+  font-size: 14px;
+  color: #555;
+}
+
+.transaction-footer {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Footer */
+.footer {
+  background-color: #38a000;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.footer img {
+  width: 120px;
+}
+
+.footer span {
+  font-weight: bold;
+  font-size: 18px;
+  margin-left: 8px;
+  vertical-align: middle;
+}

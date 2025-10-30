@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f8f8f8;
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;    /* Centers vertically */
+  height: 100vh;          /* Full viewport height */
+}
+
+/* Main container */
+.container {
+  width: 350px;
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+
+/* Header */
+.header {
+  background-color: #0f9d00;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 15px;
+}
+
+.header-title {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+/* Menu Button (upper left) */
+.menu-btn {
+  position: absolute;
+  left: 15px;
+  background-color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-weight: bold;
+  color: #0f9d00;
+  cursor: pointer;
+}
+
+/* Booking Cards */
+.booking {
+  border: 2px solid #c8e6c9;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 15px;
+}
+
+.booking.active {
+  border-color: #0f9d00;
+}
+
+.booking-date {
+  font-weight: bold;
+  color: #333;
+}
+
+.booking-detail {
+  color: #666;
+  font-size: 0.9em;
+  margin: 5px 0;
+}
+
+.booking-price {
+  color: #0f9d00;
+  font-weight: bold;
+}
+
+/* Footer */
+.footer {
+  background-color: #0f9d00;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.footer img {
+  width: 110px;
+}
